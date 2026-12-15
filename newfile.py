@@ -6,3 +6,4 @@ elif entrada == 2;
   print ("Olá Mundo! 2")
 else
   print ("Olá Mundo Burro!")
+#um mais um é dois

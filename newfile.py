@@ -6,8 +6,3 @@ elif entrada == 2:
   print ("Olá Mundo! 2")
 else:
   print ("Olá Mundo Burro!")
-
-  ''' Em Python, não existe um símbolo oficial exclusivo para comentários de várias linhas,
- mas você pode usar três aspas  para envolver o texto ou colocar o símbolo #
-no início de cada linha '''
- 
